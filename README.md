@@ -1,9 +1,12 @@
 # NeuSpecKit
-![NeuSpecKit interface](pic/001.png)
+
+<p align="center">
+  <img src="pic/001.png" alt="NeuSpecKit logo" width="420">
+</p>
 
 **NeuSpecKit** is an inquiry-based Python GUI module for teaching neutron activation, neutron spectrum unfolding, and ill-posed inverse problems in upper-division undergraduate physics or nuclear engineering courses.
 
-The module turns neutron spectrum unfolding into a **Science Holmes** investigation: students infer an invisible neutron spectrum from indirect experimental evidence, activation products, nuclear reaction cross sections, and a physically motivated prior spectrum.
+The repository provides the NeuSpecKit software, source code, citation metadata, and complete teaching manuals for classroom implementation. The module turns neutron spectrum unfolding into a **Science Holmes** investigation: students infer an invisible neutron spectrum from indirect experimental evidence, activation products, nuclear reaction cross sections, and a physically motivated prior spectrum.
 
 ## Download
 
@@ -23,9 +26,17 @@ For most instructors and students, no Python installation is required.
 2. Unzip the downloaded package to a local folder.
 3. Run `NeuSpecKit.exe`.
 4. Open the teaching manual in the `Teaching Guide` folder.
-5. Follow the activity sequence and use the included example data files.
+5. Follow the activity sequence in the teaching manual and use the included example data files.
 
 The source code is provided separately for transparency, reproducibility, and further development.
+
+## Teaching guide
+
+All instructor-facing teaching materials are provided in the [`Teaching Guide`](Teaching%20Guide) folder.
+
+The teaching manual includes the theoretical background, activity design, guided questions, formulas, worksheets, software workflow, example outputs, and verification notes required to implement the module in class.
+
+Chinese and English versions of the teaching manual will be provided in this folder.
 
 ## Educational purpose
 
@@ -61,18 +72,9 @@ This module is intended for:
 
 ## Suggested teaching flow
 
-A compact teaching implementation can be completed in approximately **3 hours**:
-
-1. Introduce neutron activation, activity, half-life, reaction cross sections, and indirect neutron measurement.
-2. Use the Neutron Station to collect experimental information and activity data.
-3. Plot and compare reaction cross sections from nuclear data files.
-4. Build activation-equation coefficient files using the Data Preparation module.
-5. Perform neutron spectrum unfolding using 60-group and 113-group structures.
-6. Compare the unfolded spectra and discuss mathematical versus physical interpretations of ill-posed problems.
+A compact teaching implementation can be completed in approximately **3 hours**. The complete lesson sequence, classroom activities, guiding questions, theoretical formulas, assignments, and example outputs are provided in the teaching manual.
 
 ## Repository contents
-
-Recommended organization:
 
 ```text
 NeuSpecKit/
@@ -88,10 +90,6 @@ NeuSpecKit/
 
 Executable packages are distributed through the GitHub **Releases** page and are not stored directly in the repository.
 
-## Teaching guide
-
-The instructor-facing teaching manuals are provided in the [`Teaching Guide`](Teaching%20Guide) folder. The folder currently contains the teaching manual PDF, and both Chinese and English versions will be included there in future updates.
-
 ## Citation
 
 If you use this module in teaching or research, please cite this repository. A machine-readable citation file is provided in [`CITATION.cff`](CITATION.cff).
@@ -101,20 +99,21 @@ If you use this module in teaching or research, please cite this repository. A m
 Teaching materials and source code are released under the **Creative Commons Attribution-NonCommercial 4.0 International License (CC BY-NC 4.0)** unless otherwise stated. See [`LICENSE.md`](LICENSE.md).
 
 ---
+
 ## Author & Contact
+
 **Dr. Li-Fang Chen**  
 Science Teaching Materials Development  
 📧 Email: lifangchen0507@gmail.com  
-🔬 ORCID:  [https://orcid.org/0009-0007-0352-735X](https://orcid.org/0009-0007-0352-735X)
+🔬 ORCID: [https://orcid.org/0009-0007-0352-735X](https://orcid.org/0009-0007-0352-735X)
 
 **Dr. Yu-Lim Chen**  
-Science Education Methodology Research & Gifted Education   
-🌐 Website:  https://scholar.lib.ntnu.edu.tw/en/persons/yu-lim-chen-2  
-📧 Email:  chendaneyl@ntnu.edu.tw  
-🔬 ORCID:  https://orcid.org/0000-0003-3128-8759  
+Science Education Methodology Research & Gifted Education  
+🌐 Website: https://scholar.lib.ntnu.edu.tw/en/persons/yu-lim-chen-2  
+📧 Email: chendaneyl@ntnu.edu.tw  
+🔬 ORCID: https://orcid.org/0000-0003-3128-8759
 
 ---
-
 
 ## Related work
 
