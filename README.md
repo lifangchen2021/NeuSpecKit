@@ -57,12 +57,11 @@ NeuSpecKit/
 ├── README.md
 ├── CITATION.cff
 ├── LICENSE.md
-├── docs/
-│   └── TEACHING_GUIDE.md
-├── examples/
-├── data/
-├── src/ or NeuSpecKit/
-└── manuscripts/
+├── Teaching Guige/
+│   └── 未定型中子活化系統之能譜反演教學模組_V1.pdf
+├── souece code/
+├── Teaching Guide/
+└── pic/
 ```
 
 ## Teaching guide
