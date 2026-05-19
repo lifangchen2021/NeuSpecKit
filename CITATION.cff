@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+title: "NeuSpecKit: An Inquiry-Based Teaching Module for Neutron Spectrum Unfolding"
+message: "If you use NeuSpecKit in teaching or research, please cite this repository."
+type: software
+authors:
+  - family-names: Chen
+    given-names: Li-Fang
+    email: lifangchen0507@gmail.com
+    affiliation: "Department of Physics & School of Teacher Education, National Taiwan Normal University; National Atomic Research Institute"
+  - family-names: Chen
+    given-names: Yu-Lim
+    email: chendaneyl@ntnu.edu.tw
+    affiliation: "Department of Physics & School of Teacher Education, National Taiwan Normal University"
+repository-code: "https://github.com/lifangchen2021/NeuSpecKit"
+license: CC-BY-NC-4.0
+version: "0.1.0"
+date-released: "2026-02-01"
+keywords:
+  - neutron activation
+  - neutron spectrum unfolding
+  - ill-posed inverse problem
+  - physics education
+  - computational physics
+  - Nature of Science
+abstract: "NeuSpecKit is an inquiry-based Python GUI teaching module for introducing neutron activation, neutron spectrum unfolding, and ill-posed inverse problems to upper-division physics and nuclear engineering students."
