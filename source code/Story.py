@@ -87,7 +87,7 @@ class StoryTab(tk.Frame):
 
         # 熱區：用「原始圖片座標」定義（縮放後會自動對應）
         self.hotspots = [
-            {"rect": (838, 367, 893, 429), "title": "Neutron target station", "text": """Neutron Target Station
+            {"rect": (887, 373, 943, 439), "title": "Neutron target station", "text": """Neutron Target Station
 
 Neutrons are produced by bombarding beryllium with protons.
 Neutron activation material placement area, used to measure the neutron energy spectrum and flux.
