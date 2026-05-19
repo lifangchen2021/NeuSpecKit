@@ -5,6 +5,28 @@
 
 The module turns neutron spectrum unfolding into a **Science Holmes** investigation: students infer an invisible neutron spectrum from indirect experimental evidence, activation products, nuclear reaction cross sections, and a physically motivated prior spectrum.
 
+## Download
+
+The recommended way to use NeuSpecKit is to download the latest compressed executable package from the GitHub **Releases** page.
+
+- **For instructors and students:** use the `.exe` package. No Python installation is required.
+- **For developers:** see the `source code` folder.
+- **For teaching materials:** see the `Teaching Guide` folder.
+
+Executable packages are distributed through GitHub **Releases** rather than stored directly in this repository.
+
+## Quick start
+
+For most instructors and students, no Python installation is required.
+
+1. Download the latest NeuSpecKit executable package from the **Releases** page.
+2. Unzip the downloaded package to a local folder.
+3. Run `NeuSpecKit.exe`.
+4. Open the teaching manual in the `Teaching Guide` folder.
+5. Follow the activity sequence and use the included example data files.
+
+The source code is provided separately for transparency, reproducibility, and further development.
+
 ## Educational purpose
 
 NeuSpecKit is designed to help students experience how scientific knowledge is constructed when direct measurement is not possible. Through a guided computational activity, students connect:
@@ -63,6 +85,8 @@ NeuSpecKit/
 ├── source code/
 └── pic/
 ```
+
+Executable packages are distributed through the GitHub **Releases** page and are not stored directly in the repository.
 
 ## Teaching guide
 
