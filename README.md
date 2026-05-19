@@ -58,15 +58,15 @@ NeuSpecKit/
 ├── CITATION.cff
 ├── LICENSE.md
 ├── Teaching Guide/
-│   └── 未定型中子活化系統之能譜反演教學模組_V1.pdf
+│   ├── [Chinese teaching manual]
+│   └── [English teaching manual]
 ├── source code/
-├── Teaching Guide/
 └── pic/
 ```
 
 ## Teaching guide
 
-See [`docs/TEACHING_GUIDE.md`](docs/TEACHING_GUIDE.md) for the recommended structure of the instructor-facing teaching guide and EJP-friendly repository documentation.
+The instructor-facing teaching manuals are provided in the [`Teaching Guide`](Teaching%20Guide) folder. The folder currently contains the teaching manual PDF, and both Chinese and English versions will be included there in future updates.
 
 ## Citation
 
