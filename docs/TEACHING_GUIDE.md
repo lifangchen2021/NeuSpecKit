@@ -1,95 +1,35 @@
 # Teaching Guide
 
-## Overview
+The formal teaching guide for this repository is provided as a PDF in the repository's **Teaching Guide** folder.
 
-This guide supports instructors who want to use **NeuSpecKit** as a compact computational module for teaching neutron activation, neutron spectrum unfolding, and ill-posed inverse problems.
+This Markdown file serves as a short landing page for instructors and manuscript reviewers.
 
-The module is designed around an inquiry sequence:
+## Purpose
 
-> Context → Modeling → Computation → Validation → Reflection
+NeuSpecKit is an inquiry-based teaching module for introducing neutron activation, neutron spectrum unfolding, and ill-posed inverse problems to upper-division physics and nuclear engineering students.
 
-Students begin with an indirect-measurement scenario, construct activation equations from nuclear data and experimental parameters, perform spectrum unfolding, and reflect on the model dependence of physical inference.
+The full PDF teaching guide contains the detailed instructor-facing material, including:
 
-## Learning objectives
+- teaching philosophy and course overview;
+- target audience and learning objectives;
+- suggested course schedule;
+- software-module workflow;
+- classroom activities and assignments;
+- example outputs and discussion prompts;
+- verification notes for the instructional spectrum-unfolding activity.
 
-After completing the module, students should be able to:
+## Recommended use
 
-1. Explain why neutron spectra often require indirect measurement.
-2. Relate activation-product activity to neutron flux, reaction cross section, irradiation time, cooling time, and decay constant.
-3. Interpret neutron reaction cross-section curves and identify threshold behavior.
-4. Build a response-matrix representation of neutron activation equations.
-5. Explain why spectrum unfolding from activation products is an ill-posed inverse problem.
-6. Compare unfolded spectra generated from different energy-group structures.
-7. Discuss the role of prior spectra, model assumptions, and physical judgment in scientific inference.
+For journal submission or course implementation, cite this repository as the reproducible companion resource and use the PDF teaching guide as the authoritative instructional document.
 
-## Suggested audience
+## Suggested manuscript positioning
 
-The teaching module is suitable for:
+For an EJP-style introductory paper, the repository can be described as a companion package containing:
 
-- upper-division undergraduate physics students;
-- nuclear engineering students;
-- advanced laboratory or computational physics courses;
-- students who have studied introductory modern physics or nuclear physics.
+1. the NeuSpecKit software tool;
+2. the instructor teaching guide;
+3. example activity data;
+4. reproducible teaching outputs;
+5. citation and licensing information.
 
-## Suggested schedule: 3-hour implementation
-
-| Time | Activity | Main concept |
-|---|---|---|
-| 0:00–0:40 | Instructor introduction to activity, half-life, neutron activation, and radiation detection | Neutron activation physics |
-| 0:40–0:50 | Guided access to nuclear reaction databases | Nuclear data literacy |
-| 0:50–1:00 | Break and discussion | Reflection |
-| 1:00–1:10 | Use Neutron Station and Cross Section Plot | Indirect evidence and cross sections |
-| 1:10–1:20 | Complete activation material and activity table | Experimental modeling |
-| 1:20–1:40 | Generate activation-equation coefficient files | Matrix representation |
-| 1:40–1:50 | Break and discussion | Reflection |
-| 1:50–2:10 | Perform neutron spectrum unfolding | Ill-posed inverse problem |
-| 2:10–2:30 | Compare 60-group and 113-group spectra | Discretization and model dependence |
-| 2:30–2:50 | Instructor-led synthesis and discussion | Nature of Science |
-
-## Recommended instructor preparation
-
-Before class, instructors should prepare:
-
-- NeuSpecKit executable or Python environment;
-- activation-material table;
-- activity measurement dataset;
-- reaction cross-section files;
-- prior spectrum files, such as 60-group and 113-group spectra;
-- worksheet or report prompts;
-- a short explanation of underdetermined systems and prior constraints.
-
-## Core teaching questions
-
-The module works best when students are asked to justify their modeling decisions. Suggested discussion questions include:
-
-1. Why can neutron flux not be inferred from a single activation product without assumptions?
-2. What does a reaction cross section tell us physically?
-3. Why do threshold reactions provide information about higher-energy neutrons?
-4. Is a finer energy-group structure always better? Why or why not?
-5. What role does the prior spectrum play in an ill-posed inverse problem?
-6. When two activation products suggest different spectral corrections, what physical or computational causes might explain the discrepancy?
-7. How should scientists communicate results that depend on model assumptions?
-
-## Suggested assessment
-
-For a short implementation, assessment can be based on:
-
-- completed activation-material table;
-- cross-section interpretation worksheet;
-- generated spectrum-unfolding output;
-- comparison of total neutron flux from different group structures;
-- short written reflection on prior spectra and model uncertainty.
-
-For a longer course project, students can submit a report comparing neutron spectrum measurement methods, activation-material selection strategies, or applications of neutron activation analysis.
-
-## Notes for manuscript preparation
-
-For journal submission, this repository can be cited as the reproducible teaching-resource companion to an article introducing the module. The paper should focus on the pedagogical value of the activity rather than serving as a complete software manual.
-
-Recommended manuscript emphasis:
-
-- indirect measurement in nuclear physics;
-- ill-posed inverse problems as an undergraduate teaching topic;
-- the role of prior spectra and physical judgment;
-- compact computational laboratory design;
-- representative student tasks and outputs.
+The manuscript itself should focus on the pedagogical value of using neutron activation spectrum unfolding to teach indirect measurement, model-based inference, and ill-posed inverse problems, rather than reproducing the full teaching manual.
