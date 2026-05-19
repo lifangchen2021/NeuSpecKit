@@ -59,7 +59,7 @@ NeuSpecKit/
 ├── LICENSE.md
 ├── Teaching Guide/
 │   └── 未定型中子活化系統之能譜反演教學模組_V1.pdf
-├── souece code/
+├── source code/
 ├── Teaching Guide/
 └── pic/
 ```
