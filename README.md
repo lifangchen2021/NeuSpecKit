@@ -1,4 +1,5 @@
 # NeuSpecKit
+![NeuSpecKit interface](pic/001.png)
 
 **NeuSpecKit** is an inquiry-based Python GUI module for teaching neutron activation, neutron spectrum unfolding, and ill-posed inverse problems in upper-division undergraduate physics or nuclear engineering courses.
 
