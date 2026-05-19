@@ -76,12 +76,21 @@ If you use this module in teaching or research, please cite this repository. A m
 
 Teaching materials and source code are released under the **Creative Commons Attribution-NonCommercial 4.0 International License (CC BY-NC 4.0)** unless otherwise stated. See [`LICENSE.md`](LICENSE.md).
 
-## Authors
+---
+## Author & Contact
+**Dr. Li-Fang Chen**  
+Science Teaching Materials Development  
+📧 Email: lifangchen0507@gmail.com  
+🔬 ORCID:  [https://orcid.org/0009-0007-0352-735X](https://orcid.org/0009-0007-0352-735X)
 
-- **Li-Fang Chen**  
-  Department of Physics & School of Teacher Education, National Taiwan Normal University; National Atomic Research Institute
-- **Yu-Lim Chen**  
-  Department of Physics & School of Teacher Education, National Taiwan Normal University
+**Dr. Yu-Lim Chen**  
+Science Education Methodology Research & Gifted Education   
+🌐 Website:  https://scholar.lib.ntnu.edu.tw/en/persons/yu-lim-chen-2  
+📧 Email:  chendaneyl@ntnu.edu.tw  
+🔬 ORCID:  https://orcid.org/0000-0003-3128-8759  
+
+---
+
 
 ## Related work
 
