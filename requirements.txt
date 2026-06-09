@@ -1,0 +1,11 @@
+# Core runtime dependencies for NeuSpecKit
+# Tested for the Python GUI source-code version.
+# tkinter is part of the Python standard library and is therefore not listed here.
+
+numpy>=1.24
+pandas>=2.0
+matplotlib>=3.7
+scipy>=1.10
+Pillow>=10.0
+openpyxl>=3.1
+xlrd>=2.0
