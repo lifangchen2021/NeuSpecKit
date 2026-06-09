@@ -30,13 +30,24 @@ For most instructors and students, no Python installation is required.
 
 The source code is provided separately for transparency, reproducibility, and further development.
 
+## Running from source
+
+The executable release is recommended for classroom users. Running from source is intended for developers, reviewers, or users who want to inspect or modify the Python code.
+
+```bash
+pip install -r requirements.txt
+python "source code/NeuSpecKit_Chinese.py"
+```
+
+The current source-code entry point is the Chinese-interface version. The bilingual executable release provides both Chinese and English user-facing versions.
+
 ## Teaching guide
 
 All instructor-facing teaching materials are provided in the [`Teaching Guide`](Teaching%20Guide) folder.
 
 The teaching manual includes the theoretical background, activity design, guided questions, formulas, worksheets, software workflow, example outputs, and verification notes required to implement the module in class.
 
-Chinese and English versions of the teaching manual will be provided in this folder.
+Chinese and English versions of the teaching manual are provided in this folder.
 
 ## Educational purpose
 
@@ -81,6 +92,7 @@ NeuSpecKit/
 ├── README.md
 ├── CITATION.cff
 ├── LICENSE.md
+├── requirements.txt
 ├── Teaching Guide/
 │   ├── [Chinese teaching manual]
 │   └── [English teaching manual]
