@@ -10,23 +10,22 @@ The repository provides the NeuSpecKit software, source code, citation metadata,
 
 ## Download
 
-The recommended way to use NeuSpecKit is to download the latest compressed executable package from the GitHub **Releases** page.
+The recommended way to use NeuSpecKit is to download the latest Windows executable from the GitHub [**Releases** page](https://github.com/lifangchen2021/NeuSpecKit/releases/latest).
 
-- **For instructors and students:** use the `.exe` package. No Python installation is required.
+- **For instructors and students:** download `NeuSpecKit.v1.0.0.exe` (English interface). No Python installation is required.
 - **For developers:** see the `source code` folder.
 - **For teaching materials:** see the `Teaching Guide` folder.
 
-Executable packages are distributed through GitHub **Releases** rather than stored directly in this repository.
+The Windows executable is distributed through GitHub **Releases** rather than stored directly in this repository.
 
 ## Quick start
 
 For most instructors and students, no Python installation is required.
 
-1. Download the latest NeuSpecKit executable package from the **Releases** page.
-2. Unzip the downloaded package to a local folder.
-3. Run `NeuSpecKit.exe`.
-4. Open the teaching manual in the `Teaching Guide` folder.
-5. Follow the activity sequence in the teaching manual and use the included example data files.
+1. Download `NeuSpecKit.v1.0.0.exe` from the **Releases** page.
+2. Run the downloaded executable directly; no extraction is required.
+3. Open the teaching manual in the `Teaching Guide` folder.
+4. Follow the activity sequence in the teaching manual and use the included example data files.
 
 The source code is provided separately for transparency, reproducibility, and further development.
 
@@ -39,7 +38,7 @@ pip install -r requirements.txt
 python "source code/NeuSpecKit_Chinese.py"
 ```
 
-The current source-code entry point is the Chinese-interface version. The bilingual executable release provides both Chinese and English user-facing versions.
+The command above launches the Chinese-interface version from source. The English-interface source entry point is `source code/NeuSpecKit.py`. The current Release provides the English Windows executable; teaching manuals are available in both English and Traditional Chinese.
 
 ## Teaching guide
 
