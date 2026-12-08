@@ -119,11 +119,10 @@ Science Teaching Materials Development
 📧 Email: lifangchen0507@gmail.com  
 🔬 ORCID: [https://orcid.org/0009-0007-0352-735X](https://orcid.org/0009-0007-0352-735X)
 
-**Dr. Yu-Lim Chen**  
-Science Education Methodology Research & Gifted Education  
-🌐 Website: https://scholar.lib.ntnu.edu.tw/en/persons/yu-lim-chen-2  
-📧 Email: chendaneyl@ntnu.edu.tw  
-🔬 ORCID: https://orcid.org/0000-0003-3128-8759
+**Dr. Tai-Hung Wu**  
+Theoretical Physics, Nuclear Engineering & Risk Assessment  
+📧 Email: thwu@nari.org.tw  
+🔬 ORCID: [https://orcid.org/0000-0002-9150-5850](https://orcid.org/0000-0002-9150-5850)
 
 ---
 
