@@ -16,7 +16,7 @@ Full license text: <https://creativecommons.org/licenses/by-nc/4.0/>
 
 ## Preferred attribution
 
-Chen, L.-F. and Chen, Y.-L. *NeuSpecKit: An Inquiry-Based Teaching Module for Neutron Spectrum Unfolding*. GitHub repository: <https://github.com/lifangchen2021/NeuSpecKit>.
+Chen, L.-F. and Wu, T.-H. *NeuSpecKit: An Inquiry-Based Teaching Module for Neutron Spectrum Unfolding*. GitHub repository: <https://github.com/lifangchen2021/NeuSpecKit>.
 
 ## Third-party data and resources
 
