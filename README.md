@@ -115,7 +115,7 @@ Teaching materials and source code are released under the **Creative Commons Att
 ## Author & Contact
 
 **Dr. Li-Fang Chen**  
-Science Teaching Materials Development  
+Science Teaching Materials Development, Nuclear Engineering, Radiation Safety & Software Development  
 📧 Email: lifangchen0507@gmail.com  
 🔬 ORCID: [https://orcid.org/0009-0007-0352-735X](https://orcid.org/0009-0007-0352-735X)
 
