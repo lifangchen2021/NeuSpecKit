@@ -6,11 +6,13 @@ authors:
   - family-names: Chen
     given-names: Li-Fang
     email: lifangchen0507@gmail.com
-    affiliation: "Department of Physics & School of Teacher Education, National Taiwan Normal University; National Atomic Research Institute"
-  - family-names: Chen
-    given-names: Yu-Lim
-    email: chendaneyl@ntnu.edu.tw
-    affiliation: "Department of Physics & School of Teacher Education, National Taiwan Normal University"
+    affiliation: "National Atomic Research Institute"
+    orcid: "https://orcid.org/0009-0007-0352-735X"
+  - family-names: Wu
+    given-names: Tai-Hung
+    email: thwu@nari.org.tw
+    affiliation: "National Atomic Research Institute"
+    orcid: "https://orcid.org/0000-0002-9150-5850"
 repository-code: "https://github.com/lifangchen2021/NeuSpecKit"
 license: CC-BY-NC-4.0
 version: "1.0.0"
