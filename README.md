@@ -125,6 +125,15 @@ Theoretical Physics, Nuclear Engineering & Risk Assessment
 
 ---
 
-## Related work
+## Related Work
 
-This teaching module is associated with the broader SpecKit/NeuSpecKit development for neutron spectrum unfolding using activation reactions.
+NeuSpecKit bridges research-oriented neutron spectrum unfolding and inquiry-based physics education. It builds upon previous research and educational developments.
+
+### Research Foundations
+
+- **SpecKit (SoftwareX):** Chen, L.-F. (2025). [SpecKit: an integrated toolkit for neutron spectrum unfolding using activation reactions](https://doi.org/10.1016/j.softx.2025.102456). *SoftwareX*, 32, 102456. Provides the computational foundation for NeuSpecKit.
+- **Energy-group resolution (Kerntechnik):** Chen, L.-F. and Chen, Y.-L. (2026). [Effects of energy-group resolution on SpecKit-based neutron spectrum unfolding](https://doi.org/10.1515/kern-2026-0026). *Kerntechnik*. Provides the scientific background for the comparative energy-group learning activities in NeuSpecKit.
+
+### Companion Educational Module
+
+- **DiffraLab (European Journal of Physics):** Chen, L.-F. and Chen, Y.-L. (2026). [DiffraLab: an interactive dual-modeling platform for exploring neutron and X-ray diffraction principles in undergraduate education](https://doi.org/10.1088/1361-6404/ae3e2e). *European Journal of Physics*, 47, 025501. DiffraLab and NeuSpecKit are complementary educational modules developed within the same neutron science station framework, addressing diffraction physics and neutron spectrum unfolding, respectively.
